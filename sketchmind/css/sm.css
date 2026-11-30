@@ -1235,7 +1235,6 @@ section.slide.research-profile { padding: 0; }
 .research-original-wide p { font-size: 29px; line-height: 1.2; margin: 22px 0 0; }
 .research-original-generation p { margin-top: 15px; }
 .research-original-generation .research-methods { display: flex; justify-content: center; gap: 65px; margin-top: 14px; }
-.research-original-labs { position: absolute; left: 450px; bottom: 28px; width: 600px; height: 48px; object-fit: contain; }
 
 /* Recursion prototype: current work, live demonstration, and invitation. */
 .rec-kicker { color: #76519c; font-size: 27px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 24px; }
@@ -1275,8 +1274,6 @@ section.slide.recursion-live { padding: 45px 75px 95px; }
 .research-original-flow { top: 366px; height: 555px; justify-content: space-between; }
 .research-original-flow span { display: block; width: 2px; height: 242px; flex: 1; min-height: 0; margin: 17px 0 19px; background: #111; font-size: 0; position: relative; }
 .research-original-flow span::after { content: ''; position: absolute; bottom: 0; left: -5px; width: 10px; height: 10px; border-right: 2px solid #111; border-bottom: 2px solid #111; transform: rotate(45deg); }
-.research-original-logos { position: absolute; left: 148px; bottom: 27px; width: 210px; }
-#stage:has(section.research-profile.active) #foot { display: none; }
 
 /* Use the original me.pptx type family on its research overview only. */
 @font-face { font-family: "Research Corbel"; src: url("../assets/fonts/Corbel.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
