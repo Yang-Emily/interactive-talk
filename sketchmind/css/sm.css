@@ -1215,16 +1215,27 @@ section.slide.center.leaving { display: flex; flex-direction: column; justify-co
 .teaching-doodle .doodle-person { stroke: #c66a38; }
 .teaching-doodle .doodle-object { stroke: #76519c; }
 
-/* PhD research overview, using the deck's native typography. */
-.research-profile h2 { font-size: 61px; line-height: 1.12; margin-bottom: 43px; }
-.research-profile .research-subtitle { color: #76519c; font-weight: 400; }
-.research-programme { display: grid; grid-template-columns: 180px 1fr; column-gap: 40px; row-gap: 27px; align-items: stretch; }
-.research-phase { font-size: 30px; font-weight: 500; color: #777; display: flex; align-items: center; }
-.research-domains { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
-.research-domain, .research-wide { border-top: 3px solid #d8cce5; padding-top: 18px; }
-.research-wp { color: #76519c; font-size: 26px; font-weight: 600; margin-bottom: 15px; }
-.research-profile h3 { font-size: 37px; line-height: 1.16; font-weight: 500; margin-bottom: 15px; }
-.research-profile .research-programme p { font-size: 27px; color: #666; line-height: 1.3; margin: 0 0 5px; }
+/* Original research overview composition with native deck typography. */
+section.slide.research-profile { padding: 0; }
+.research-profile .research-original-title { position: absolute; left: 115px; top: 58px; font-size: 49px; line-height: 1.12; margin: 0; letter-spacing: 0; }
+.research-original-title span { color: #cec5d5; font-size: 46px; }
+.research-original-flow { position: absolute; left: 190px; top: 360px; width: 275px; display: flex; align-items: center; flex-direction: column; font-size: 35px; }
+.research-original-flow span { font-family: var(--font); font-size: 145px; line-height: 1.05; font-weight: 300; margin: 7px 0; }
+.research-original-columns { position: absolute; left: 492px; right: 185px; top: 211px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 42px; row-gap: 30px; }
+.research-original-project { background: #fbf9fc; border-radius: 0 0 25px 25px; overflow: visible; text-align: center; position: relative; }
+.research-original-project h3, .research-original-wide h3 { background: #f0e8f5; font-size: 29px; line-height: 49px; text-align: center; font-weight: 600; margin: 0; white-space: nowrap; }
+.research-original-project h3 strong, .research-original-wide h3 strong { font-size: 37px; }
+.research-original-project img { display: block; width: calc(100% - 70px); height: 170px; object-fit: cover; object-position: center top; margin: 10px auto 0; }
+.research-original-project p { font-size: 30px; line-height: 1.13; margin: 0; height: 82px; }
+.research-original-project::after { content: '↓'; position: absolute; bottom: -42px; left: calc(50% - 15px); color: #8e5bd6; font-size: 44px; line-height: 44px; }
+.research-original-next { background: #fbf9fc; font-size: 29px; text-align: center; line-height: 1.15; padding: 7px 0 12px; border-radius: 6px; }
+.research-original-wide { position: absolute; left: 492px; right: 185px; background: #fbf9fc; border-radius: 0 0 14px 14px; text-align: center; }
+.research-original-learning { top: 658px; height: 152px; }
+.research-original-generation { top: 827px; height: 179px; }
+.research-original-wide p { font-size: 29px; line-height: 1.2; margin: 22px 0 0; }
+.research-original-generation p { margin-top: 15px; }
+.research-original-generation .research-methods { display: flex; justify-content: center; gap: 65px; margin-top: 14px; }
+.research-original-labs { position: absolute; left: 450px; bottom: 28px; width: 600px; height: 48px; object-fit: contain; }
 
 /* Recursion prototype: current work, live demonstration, and invitation. */
 .rec-kicker { color: #76519c; font-size: 27px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 24px; }
@@ -1260,3 +1271,9 @@ section.slide.recursion-live { padding: 45px 75px 95px; }
 .rec-feedback p { font-size: 34px; margin-bottom: 8px; }
 .rec-email { color: #76519c; font-size: 30px; }
 .rec-invite-qr { width: 540px; height: 540px; object-fit: contain; }
+
+.research-original-flow { top: 366px; height: 555px; justify-content: space-between; }
+.research-original-flow span { display: block; width: 2px; height: 242px; flex: 1; min-height: 0; margin: 17px 0 19px; background: #111; font-size: 0; position: relative; }
+.research-original-flow span::after { content: ''; position: absolute; bottom: 0; left: -5px; width: 10px; height: 10px; border-right: 2px solid #111; border-bottom: 2px solid #111; transform: rotate(45deg); }
+.research-original-logos { position: absolute; left: 148px; bottom: 27px; width: 210px; }
+#stage:has(section.research-profile.active) #foot { display: none; }
