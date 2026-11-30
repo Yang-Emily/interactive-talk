@@ -8,7 +8,7 @@
 <title>SketchMind · UIST 2026</title>
 <link rel="stylesheet" href="../css/deck.css?v=95">
 <link rel="stylesheet" href="../css/demos.css?v=91">
-<link rel="stylesheet" href="css/sm.css?v=255">
+<link rel="stylesheet" href="css/sm.css?v=256">
 </head>
 <body>
 <div id="stage">
@@ -136,7 +136,7 @@
       [1] As the trace grows, it gets really long. That's trace explosion: it's tedious, and errors easily hide in it.
       [2] Then, when they look back at the trace, they face the abstraction leap.
       [3] It's hard to see the structure behind these steps, like which part is a loop and which is an if-else.
-      [4] And once they finish one example, they feel pretty good about it. But when a new example comes along, does their plan still work?
+      [4] And once they finish one example, does their plan still work when a new example comes along?
       [5] They have to trace it all over again from scratch. That's instance overfitting.
     </aside>
   </section>
@@ -352,7 +352,7 @@
     </div>
     <aside class="notes">
       After one pass, her array looks sorted.
-      [1] Alice clicks Done. SketchMind provides a counterexample: what if the 4 were a 2?
+      [1] Alice clicks Done. SketchMind provides a counterexample: what if the 4 were 2?
       [2] It replays her own steps on the new array, and the result is not sorted.
     </aside>
   </section>
@@ -500,12 +500,12 @@
       </div>
     </div>
     <aside class="notes">
-      Now we pass these three blocks to Z3, a constraint solver. Think of it as a calculator for conditions: it finds an input that satisfies all of them, with the smallest possible change.
+      Now we pass these to Z3, a constraint solver. Think of it as a calculator for conditions: it finds an input that satisfies all of them, with the smallest possible change.
       [1] It first finds three candidates, each changing only one position.
       [2] Then it keeps the smallest change: a change of 2.
       [3] Finally, it picks the smallest values: 3, 1, 7, 2.
-      [4] Now we have found a counterexample: her plan leaves it not sorted. Her plan on it ...not sorted
-      So that's how SketchMind works. Next, let's see how learners actually used it.
+      [4] Now we have found a counterexample. Run her plan on it, and... it's not sorted.
+      So that's how SketchMind finds counterexample. Next, let's see how learners actually used it.
     </aside>
   </section>
 
@@ -621,7 +621,7 @@
       </div>
     </div>
     <aside class="notes">
-      Then they tried SketchMind. Participants told us they traced less in their heads, for example to figure out how to flip the array.
+      In SketchMind, participants told us they traced less in their heads, for example to figure out how to flip the array.
       [1] Second, merging steps into a new pen felt like creating a function.
       [2] Third, the trace views got mixed reactions: values felt intuitive, while the parameter view was "more like coding".
       [3] And finally, counterexamples exposed the steps they missed: they "encourage you to think in the opposite direction".
@@ -664,10 +664,10 @@
       <li>[4] G. J. Posner, K. A. Strike, P. W. Hewson, and W. A. Gertzog. 1982. Accommodation of a Scientific Conception: Toward a Theory of Conceptual Change. <i>Science Education</i> 66, 2, 211–227. <a href="https://doi.org/10.1002/sce.3730660207">doi.org/10.1002/sce.3730660207</a></li>
     </ol>
     <aside class="notes">
-      We also talked to instructors about how SketchMind could fit into their teaching. They suggested three ways to use it.
-      In class, for active learning: students come to the front, draw together, and check the results live.
-      [1] After a lecture, as formative feedback: students check their own steps, replay them, and find their errors.
-      [2] As homework, to support conceptual change, since learners gain more by doing than by watching.
+      Instructors went through the same tasks. In the interviews, they gave us three ideas for using SketchMind in their teaching.
+      In class, students can come up to the front, draw together, and see the results live.
+      [1] After a lecture, students can use it to check their own steps, replay them, and find where they went wrong.
+      [2] And as homework, students learn more by doing than by watching.
     </aside>
   </section>
 
@@ -714,8 +714,8 @@
       <img class="dvis" src="assets/dijkstra-concept@2x.gif?v=hand" alt="Concept animation: Dijkstra on a 4-node graph driven by the ExtractMin, MarkVisited and RelaxEdge pens, ending with the shortest path S, B, A, T">
     </div>
     <aside class="notes">
-      Second， can this generalize to more complex algorithms? In the study, we went from Bubble Sort to Pancake Sort, just by adding new primitive pens.
-      For Dijkstra, we'd need more: a graph state, new pens like ExtractMin, MarkVisited, and RelaxEdge, as in this animation, and new solver predicates to check a plan on graphs.
+      Second, can this generalize to more complex algorithms? In the study, we went from Bubble Sort to Pancake Sort.
+      For Dijkstra, we'd need more pens like MarkVisited, and new solver predicates to check the plan.
     </aside>
   </section>
 
@@ -778,6 +778,22 @@
       To wrap up: SketchMind makes a hand-drawn trace executable, lets learners build structure from their own steps, and checks their plan with counterexamples. You can find more in our paper, and try the tool with this QR code. Thank you!
     </aside>
     <img class="closing-uist" src="assets/uist26.svg" alt="UIST 2026">
+  </section>
+
+  <section class="slide research-profile" data-title="Research overview · Yang Wu" data-min="0">
+    <img class="research-profile-image" src="assets/me-slide.png" alt="Yang Wu's research overview: Pedagogical Counterexample Generation for Early Programming Education">
+    <a class="research-profile-website" href="https://yang-emily.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Yang Wu's personal website"></a>
+    <aside class="notes">
+      Next, we plan to extend SketchMind to recursive algorithms. This means supporting recursive structures, beyond the linear traces we have now.
+
+      This is part of my PhD dissertation on pedagogical counterexample generation for early programming education.
+
+      In WP2, we move to interactive programs, like Scratch. Here, we want to make counterexamples playable, so students can interact with them and see where their programs go wrong.
+
+      WP3 is about learning. We will test whether counterexamples really help students learn through a classroom study.
+
+      Finally, WP4 will systematically compare methods for generating counterexamples, including LLM-based methods, fuzzing, SMT solvers, and hybrid approaches, across different programming domains.
+    </aside>
   </section>
 
   <section class="slide center bkdiv" data-backup data-title="Backup" data-min="0">
