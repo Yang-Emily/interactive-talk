@@ -1277,3 +1277,14 @@ section.slide.recursion-live { padding: 45px 75px 95px; }
 .research-original-flow span::after { content: ''; position: absolute; bottom: 0; left: -5px; width: 10px; height: 10px; border-right: 2px solid #111; border-bottom: 2px solid #111; transform: rotate(45deg); }
 .research-original-logos { position: absolute; left: 148px; bottom: 27px; width: 210px; }
 #stage:has(section.research-profile.active) #foot { display: none; }
+
+/* Use the original me.pptx type family on its research overview only. */
+@font-face { font-family: "Research Corbel"; src: url("../assets/fonts/Corbel.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Research Corbel"; src: url("../assets/fonts/Corbelb.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "Research Corbel"; src: url("../assets/fonts/Corbeli.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: "Research Corbel"; src: url("../assets/fonts/Corbelz.ttf") format("truetype"); font-weight: 700; font-style: italic; font-display: block; }
+section.slide.research-profile { font-family: "Research Corbel", Corbel, sans-serif; }
+.research-profile .research-original-title { font-size: 53.333px; }
+.research-original-title span { font-size: 48px; }
+.research-original-project h3, .research-original-wide h3 { font-weight: 700; }
+.research-original-project p, .research-original-wide p, .research-original-next { font-size: 32px; }
