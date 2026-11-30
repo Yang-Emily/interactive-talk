@@ -8,7 +8,7 @@
 <title>SketchMind · UIST 2026</title>
 <link rel="stylesheet" href="../css/deck.css?v=95">
 <link rel="stylesheet" href="../css/demos.css?v=91">
-<link rel="stylesheet" href="css/sm.css?v=256">
+<link rel="stylesheet" href="css/sm.css?v=257">
 </head>
 <body>
 <div id="stage">
@@ -784,7 +784,7 @@
     <img class="research-profile-image" src="assets/me-slide.png" alt="Yang Wu's research overview: Pedagogical Counterexample Generation for Early Programming Education">
     <a class="research-profile-website" href="https://yang-emily.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Yang Wu's personal website"></a>
     <aside class="notes">
-      Next, we plan to extend SketchMind to recursive algorithms. This means supporting recursive structures, beyond the linear traces we have now.
+      We are currently extending SketchMind to recursive algorithms. This means supporting recursive structures, beyond the linear traces we have now.
 
       This is part of my PhD dissertation on pedagogical counterexample generation for early programming education.
 
@@ -794,6 +794,37 @@
 
       Finally, WP4 will systematically compare methods for generating counterexamples, including LLM-based methods, fuzzing, SMT solvers, and hybrid approaches, across different programming domains.
     </aside>
+  </section>
+
+  <section class="slide recursion-current" data-title="Current work · SketchMind for recursion" data-min="0.7">
+    <div class="rec-kicker">Current work · SketchMind for recursion</div>
+    <h2>Three ways to express the same recursion</h2>
+    <p class="rec-subtitle">Learners draw the structure. SketchMind makes it executable.</p>
+    <div class="rec-examples"><div class="rec-example"><svg viewBox="0 0 480 360" role="img" aria-label="Nested circles expressing Fibonacci of three"><text x="22" y="42" class="ink">n = 3</text><ellipse cx="240" cy="205" rx="215" ry="140"/><text x="220" y="93" class="label">f(3) = 2</text><ellipse cx="155" cy="218" rx="95" ry="88"/><text x="125" y="155" class="label">f(2) = 1</text><ellipse cx="370" cy="218" rx="65" ry="88"/><text x="334" y="215" class="ink">f(1)</text><text x="350" y="257" class="base-text">1</text><ellipse class="base" cx="112" cy="235" rx="36" ry="29"/><ellipse class="base" cx="198" cy="235" rx="36" ry="29"/><text x="90" y="242" class="small-ink">1</text><text x="183" y="242" class="small-ink">0</text><text x="263" y="237" class="plus">+</text></svg><h3>Nested circles</h3><p>Calls nested inside their caller</p></div><div class="rec-example"><svg viewBox="0 0 480 360" role="img" aria-label="Brackets expressing the same recursive calls"><text x="22" y="42" class="ink">n = 3</text><text x="211" y="91" class="label">f(3) = 2</text><path d="M65 76 Q10 205 65 336 M415 76 Q470 205 415 336 M132 143 Q95 230 132 305 M218 143 Q255 230 218 305 M323 143 Q290 230 323 305 M384 143 Q421 230 384 305"/><text x="135" y="131" class="label">f(2) = 1</text><text x="134" y="243" class="small-ink">1 + 0</text><text x="263" y="243" class="plus">+</text><text x="322" y="212" class="ink">f(1)</text><text x="344" y="262" class="base-text">1</text></svg><h3>Brackets</h3><p>Each call enclosed by brackets</p></div><div class="rec-example"><svg viewBox="0 0 480 360" role="img" aria-label="Node-link tree expressing Fibonacci of three"><path class="edge" d="M240 86 L135 202 M240 86 L359 202 M135 202 L80 315 M135 202 L206 315"/><ellipse cx="240" cy="75" rx="49" ry="39"/><ellipse cx="135" cy="202" rx="49" ry="39"/><ellipse class="base" cx="359" cy="202" rx="49" ry="39"/><ellipse class="base" cx="80" cy="315" rx="34" ry="28"/><ellipse class="base" cx="206" cy="315" rx="34" ry="28"/><text x="218" y="24" class="label">f(3)</text><text x="113" y="150" class="label">f(2)</text><text x="337" y="150" class="label">f(1)</text><text x="223" y="87" class="plus">+</text><text x="118" y="214" class="plus">+</text><text x="350" y="214" class="small-ink">1</text><text x="72" y="324" class="small-ink">1</text><text x="198" y="324" class="small-ink">0</text></svg><h3>Node-link tree</h3><p>Calls connected in a tree</p></div></div>
+    <div class="rec-takeaway">Same recursive calls. Same base cases. <strong>f(3) = 2</strong></div>
+    <aside class="notes">This is what we're working on now: extending SketchMind to recursion, while keeping learners' own ways of drawing.
+Here are three ways to express the same recursive function: nested circles, brackets, and a node-link tree.
+They look different, but they express the same calls and how their results are combined. In this example, all three compute Fibonacci of three, which is two.
+Let me show you how this works in the current prototype.</aside>
+  </section>
+
+  <section class="slide recursion-live" data-title="Live demo · Recursion prototype" data-min="2">
+    <div class="rec-demo-heading"><div><div class="rec-kicker">Current prototype · Live demo</div><h2>Draw, expand, return</h2></div><a href="https://yang-emily.github.io/sketchmind-recursion-demo/" target="_blank" rel="noopener noreferrer">Open demo ↗</a></div>
+    <div class="rec-demo-frame"><iframe data-src="https://yang-emily.github.io/sketchmind-recursion-demo/" title="SketchMind recursion prototype" allow="fullscreen"></iframe></div>
+    <p class="rec-demo-hint">Choose <strong>General recursion</strong> · Define the calls and base cases · Expand and bring values back</p>
+    <aside class="notes">Let me show a small Fibonacci example. I'll choose General recursion.
+First, I draw the recursive calls and show how their results are combined. Then I define the base cases and set the input to three.
+Now I can expand a call, work down to a base case, and bring its value back up. As I do this, the prototype shows the corresponding code and values.
+This is still work in progress, and we'd love to hear what you think.</aside>
+  </section>
+
+  <section class="slide recursion-invite" data-title="Try it · Feedback welcome" data-min="0.3">
+    <div class="rec-kicker">SketchMind for recursion · Work in progress</div>
+    <h2>Try it. Tell us what you think.</h2>
+    <div class="rec-invite-main"><div class="rec-invite-copy"><p class="rec-invite-lead">Draw recursion in your own way.</p><a class="rec-shortlink" href="https://bit.ly/4eOO14A" target="_blank" rel="noopener noreferrer">bit.ly/4eOO14A</a><p class="rec-choose">Choose <strong>General recursion</strong></p><div class="rec-feedback"><p>What feels natural?</p><p>Where do you get stuck?</p><p>How would you use it in teaching?</p></div><a class="rec-email" href="mailto:yang.wu@inf.ethz.ch">yang.wu@inf.ethz.ch</a></div><img class="rec-invite-qr" src="assets/qr-recursion.png" alt="Scan to try the SketchMind recursion prototype"></div>
+    <aside class="notes">You're very welcome to try the prototype yourselves. Scan this QR code or open the link, then choose General recursion.
+Try drawing a recursive function in your own way. We'd love your feedback: what feels natural, where you get stuck, and what you would want to use in teaching.
+You can talk to me afterwards or send me an email. Thank you!</aside>
   </section>
 
   <section class="slide center bkdiv" data-backup data-title="Backup" data-min="0">
@@ -941,5 +972,6 @@
 <script src="js/sm-overview.js?v=91"></script>
 <script src="js/sm-concept.js?v=91"></script>
 <script src="js/sm-nav.js?v=105"></script>
+<script src="js/sm-recursion.js?v=1"></script>
 </body>
 </html>

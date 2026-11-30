@@ -1220,3 +1220,38 @@ section.slide.research-profile { padding: 0; }
 .research-profile-image { display: block; width: 100%; height: 100%; object-fit: contain; }
 .research-profile-website { position: absolute; left: 65%; top: 14%; width: 19.5%; height: 4%; }
 #stage:has(section.research-profile.active) #foot { display: none; }
+
+/* Recursion prototype: current work, live demonstration, and invitation. */
+.rec-kicker { color: #76519c; font-size: 27px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 24px; }
+.recursion-current h2, .recursion-invite h2 { font-size: 67px; margin-bottom: 18px; }
+.rec-subtitle { color: #666; font-size: 33px; }
+.rec-examples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 50px; margin-top: 35px; }
+.rec-example svg { width: 100%; height: 390px; fill: none; stroke: #8064c8; stroke-width: 3; stroke-linecap: round; }
+.rec-example svg text { stroke: none; fill: #8064c8; font-family: var(--hand); }
+.rec-example svg .ink { font-size: 29px; }
+.rec-example svg .label { font-size: 18px; }
+.rec-example svg .small-ink { font-size: 27px; fill: #b7a044; }
+.rec-example svg .base-text { font-size: 62px; fill: #b7a044; }
+.rec-example svg .plus { fill: #4b9b8c; font-size: 49px; }
+.rec-example svg .base { stroke: #d6c36f; }
+.rec-example svg .edge { stroke: #a8adb1; stroke-width: 2; }
+.rec-example h3 { font-size: 36px; margin: 18px 0 8px; }
+.rec-example p { font-size: 28px; color: #666; }
+.rec-takeaway { margin-top: 43px; padding-left: 25px; border-left: 6px solid #76519c; font-size: 34px; }
+.rec-takeaway strong { margin-left: 30px; color: #76519c; }
+section.slide.recursion-live { padding: 45px 75px 95px; }
+.rec-demo-heading { display: flex; align-items: center; justify-content: space-between; }
+.rec-demo-heading .rec-kicker { margin-bottom: 10px; font-size: 23px; }
+.rec-demo-heading h2 { font-size: 55px; margin-bottom: 22px; }
+.rec-demo-heading a { font-size: 28px; color: #76519c; }
+.rec-demo-frame { width: 100%; height: 755px; border: 1px solid #e5deec; background: #faf8fc; }
+.rec-demo-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+.rec-demo-hint { margin-top: 16px; font-size: 25px; color: #666; }
+.rec-invite-main { display: grid; grid-template-columns: 1fr 540px; align-items: center; gap: 100px; margin-top: 75px; }
+.rec-invite-lead { font-size: 42px; margin-bottom: 28px; }
+.rec-shortlink { display: inline-block; font-size: 76px; line-height: 1.2; font-weight: 700; color: #76519c; text-decoration-thickness: 3px; text-underline-offset: 9px; }
+.rec-choose { font-size: 32px; color: #666; margin-top: 20px; }
+.rec-feedback { margin: 52px 0 35px; border-left: 5px solid #76519c; padding-left: 25px; }
+.rec-feedback p { font-size: 34px; margin-bottom: 8px; }
+.rec-email { color: #76519c; font-size: 30px; }
+.rec-invite-qr { width: 540px; height: 540px; object-fit: contain; }
