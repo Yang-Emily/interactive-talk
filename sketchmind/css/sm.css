@@ -1288,8 +1288,7 @@ section.slide.research-profile { font-family: "Research Corbel", Corbel, sans-se
 
 /* Preserve the footer artwork and labels from the original PowerPoint. */
 .research-ppt-footer { position: absolute; left: 140px; bottom: 0; width: 225px; height: 108px; background: white url("../assets/me-slide.png") -140px bottom / 1920px auto no-repeat; }
-#stage:has(section.research-profile.active) #foot,
-#stage:has(section.research-profile.active) #hud { display: none; }
+#stage:has(section.research-profile.active) #foot { display: none; }
 
 .rec-feedback-questions { margin: 110px 0 0; padding-left: 48px; max-width: 1580px; }
 .rec-feedback-questions li { font-size: 48px; line-height: 1.35; margin-bottom: 50px; padding-left: 15px; }
