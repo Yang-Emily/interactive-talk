@@ -1294,3 +1294,10 @@ section.slide.research-profile { font-family: "Research Corbel", Corbel, sans-se
 .rec-feedback-questions { margin: 110px 0 0; padding-left: 48px; max-width: 1580px; }
 .rec-feedback-questions li { font-size: 48px; line-height: 1.35; margin-bottom: 50px; padding-left: 15px; }
 .rec-feedback-questions li::marker { color: #76519c; }
+
+.rec-demo-with-feedback { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 40px; align-items: stretch; }
+.rec-demo-feedback { padding: 35px 0 0 30px; border-left: 2px solid #e5deec; }
+.rec-demo-feedback h3 { font-size: 40px; line-height: 1.15; color: #76519c; margin: 0 0 45px; }
+.rec-demo-feedback ul { margin: 0; padding-left: 25px; }
+.rec-demo-feedback li { font-size: 32px; line-height: 1.3; padding-left: 4px; margin-bottom: 40px; }
+.rec-demo-feedback li::marker { color: #76519c; }
