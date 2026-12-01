@@ -23,6 +23,7 @@
   const apply = (section, step, instant = false) => {
     section.classList.toggle('research-instant', instant);
     section.classList.toggle('research-focus-recursion', step === 5);
+    section.classList.toggle('research-recursion-expanded', step >= 1);
     section.querySelectorAll('[data-research-step]').forEach(el => {
       el.classList.toggle('research-shown', Number(el.dataset.researchStep) <= step);
     });

@@ -1309,3 +1309,8 @@ section.slide.research-profile { font-family: "Research Corbel", Corbel, sans-se
 .research-profile.research-focus-recursion .research-original-next[data-research-step="1"] { box-shadow: 0 0 0 3px #8e5bd6; }
 .research-profile.research-instant [data-research-step] { transition: none; }
 @media (prefers-reduced-motion: reduce) { .research-profile [data-research-step] { transition: none; } }
+
+/* WP1 starts visible; its extension arrow appears with the first click. */
+.research-profile [data-research-step="0"] { opacity: 1; visibility: visible; }
+.research-profile .research-original-project[data-research-step="0"]::after { opacity: 0; visibility: hidden; transition: opacity .35s ease; }
+.research-profile.research-recursion-expanded .research-original-project[data-research-step="0"]::after { opacity: 1; visibility: visible; }
