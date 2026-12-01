@@ -8,7 +8,7 @@
 <title>SketchMind · UIST 2026</title>
 <link rel="stylesheet" href="../css/deck.css?v=95">
 <link rel="stylesheet" href="../css/demos.css?v=91">
-<link rel="stylesheet" href="css/sm.css?v=266">
+<link rel="stylesheet" href="css/sm.css?v=267">
 </head>
 <body>
 <div id="stage">
@@ -780,28 +780,29 @@
     <img class="closing-uist" src="assets/uist26.svg" alt="UIST 2026">
   </section>
 
-  <section class="slide research-profile" data-title="PhD research overview" data-min="0">
+  <section class="slide research-profile" data-demo="research-wps" data-title="PhD research overview" data-min="0">
     <h2 class="research-original-title">Pedagogical Counterexample Generation<br><span>for Early Programming Education</span></h2>
-    <div class="research-original-flow"><b>Design</b><span>↓</span><b>Learning</b><span>↓</span><b>Generation</b></div>
+    <div class="research-original-flow"><b data-research-step="1">Design</b><span data-research-step="3">↓</span><b data-research-step="3">Learning</b><span data-research-step="4">↓</span><b data-research-step="4">Generation</b></div>
     <div class="research-original-columns">
-      <div class="research-original-project"><h3><strong>WP1</strong> Programming Algorithms</h3><img src="assets/research-algorithms.png" alt="SketchMind algorithmic reasoning overview"><p>Counterexamples for Sketch-Based<br>Algorithmic Reasoning</p></div>
-      <div class="research-original-project"><h3><strong>WP2</strong> Programming Interactive Systems</h3><img src="assets/research-scratch.png" alt="Scratch programming prototype"><p>Educator-Co-Designed AI Support for<br>Scratch Programming</p></div>
-      <div class="research-original-next">Extending SketchMind from Iterative to<br>Recursive Algorithms</div>
-      <div class="research-original-next">Playable Counterexamples for Programming<br>Interactive Programs</div>
+      <div class="research-original-project" data-research-step="1"><h3><strong>WP1</strong> Programming Algorithms</h3><img src="assets/research-algorithms.png" alt="SketchMind algorithmic reasoning overview"><p>Counterexamples for Sketch-Based<br>Algorithmic Reasoning</p></div>
+      <div class="research-original-project" data-research-step="2"><h3><strong>WP2</strong> Programming Interactive Systems</h3><img src="assets/research-scratch.png" alt="Scratch programming prototype"><p>Educator-Co-Designed AI Support for<br>Scratch Programming</p></div>
+      <div class="research-original-next" data-research-step="1">Extending SketchMind from Iterative to<br>Recursive Algorithms</div>
+      <div class="research-original-next" data-research-step="2">Playable Counterexamples for Programming<br>Interactive Programs</div>
     </div>
-    <div class="research-original-wide research-original-learning"><h3><strong>WP3</strong> Pedagogical Value</h3><p>Large-scale Evaluation, Learning Outcome, Controlled Study<br>Effects of Counterexample-Based Feedback on Learning</p></div>
-    <div class="research-original-wide research-original-generation"><h3><strong>WP4</strong> Counterexample Generation</h3><p class="research-methods"><span>LLM-based</span><span>Fuzzing</span><span>SMT Solver</span><span>Hybrid Method</span></p><p>Technical Comparison of Generation Methods across Domains</p></div>
+    <div class="research-original-wide research-original-learning" data-research-step="3"><h3><strong>WP3</strong> Pedagogical Value</h3><p>Large-scale Evaluation, Learning Outcome, Controlled Study<br>Effects of Counterexample-Based Feedback on Learning</p></div>
+    <div class="research-original-wide research-original-generation" data-research-step="4"><h3><strong>WP4</strong> Counterexample Generation</h3><p class="research-methods"><span>LLM-based</span><span>Fuzzing</span><span>SMT Solver</span><span>Hybrid Method</span></p><p>Technical Comparison of Generation Methods across Domains</p></div>
     <div class="research-ppt-footer" role="img" aria-label="JDPLS · ETH Zurich · EPFL"></div>
     <aside class="notes">
-      We are currently extending SketchMind to recursive algorithms. This means supporting recursive structures, beyond the linear traces we have now.
+      More broadly, my PhD research focuses on pedagogical counterexample generation for early programming education.
 
-      This is part of my PhD dissertation on pedagogical counterexample generation for early programming education.
+      [1] As part of WP1, we are currently extending SketchMind to recursive algorithms, moving beyond linear traces to support recursive structures.
 
-      In WP2, we move to interactive programs, like Scratch. Here, we want to make counterexamples playable, so students can interact with them and see where their programs go wrong.
+      [2] In WP2, we move to interactive programs like Scratch, where we aim to make counterexamples playable.
 
-      WP3 is about learning. We will test whether counterexamples really help students learn through a classroom study.
+      [3] WP3 focuses on evaluating learning outcomes,
+      [4] and WP4 focuses on comparing different counterexample generation methods.
 
-      Finally, WP4 will systematically compare methods for generating counterexamples, including LLM-based methods, fuzzing, SMT solvers, and hybrid approaches, across different programming domains.
+      [5] Today, I'd like to share some of our ongoing work on recursion.
     </aside>
   </section>
 
@@ -979,6 +980,6 @@ This is still work in progress, and we'd love to hear your thoughts! What feels 
 <script src="js/sm-overview.js?v=91"></script>
 <script src="js/sm-concept.js?v=91"></script>
 <script src="js/sm-nav.js?v=105"></script>
-<script src="js/sm-recursion.js?v=1"></script>
+<script src="js/sm-recursion.js?v=2"></script>
 </body>
 </html>

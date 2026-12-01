@@ -1300,3 +1300,12 @@ section.slide.research-profile { font-family: "Research Corbel", Corbel, sans-se
 .rec-demo-feedback ul { margin: 0; padding-left: 25px; }
 .rec-demo-feedback li { font-size: 32px; line-height: 1.3; padding-left: 4px; margin-bottom: 40px; }
 .rec-demo-feedback li::marker { color: #76519c; }
+
+.research-profile [data-research-step] { opacity: 0; visibility: hidden; transition: opacity .35s ease; }
+.research-profile [data-research-step].research-shown { opacity: 1; visibility: visible; }
+.research-profile.research-focus-recursion [data-research-step="2"],
+.research-profile.research-focus-recursion [data-research-step="3"],
+.research-profile.research-focus-recursion [data-research-step="4"] { opacity: .3; }
+.research-profile.research-focus-recursion .research-original-next[data-research-step="1"] { box-shadow: 0 0 0 3px #8e5bd6; }
+.research-profile.research-instant [data-research-step] { transition: none; }
+@media (prefers-reduced-motion: reduce) { .research-profile [data-research-step] { transition: none; } }
