@@ -8,7 +8,7 @@
 <title>SketchMind · UIST 2026</title>
 <link rel="stylesheet" href="../css/deck.css?v=95">
 <link rel="stylesheet" href="../css/demos.css?v=91">
-<link rel="stylesheet" href="css/sm.css?v=268">
+<link rel="stylesheet" href="css/sm.css?v=269">
 </head>
 <body>
 <div id="stage">
@@ -780,57 +780,6 @@
     <img class="closing-uist" src="assets/uist26.svg" alt="UIST 2026">
   </section>
 
-  <section class="slide research-profile" data-demo="research-wps" data-title="PhD research overview" data-min="0">
-    <h2 class="research-original-title">Pedagogical Counterexample Generation<br><span>for Early Programming Education</span></h2>
-    <div class="research-original-flow"><b data-research-step="0">Design</b><span data-research-step="3">↓</span><b data-research-step="3">Learning</b><span data-research-step="4">↓</span><b data-research-step="4">Generation</b></div>
-    <div class="research-original-columns">
-      <div class="research-original-project" data-research-step="0"><h3><strong>WP1</strong> Programming Algorithms</h3><img src="assets/research-algorithms.png" alt="SketchMind algorithmic reasoning overview"><p>Counterexamples for Sketch-Based<br>Algorithmic Reasoning</p></div>
-      <div class="research-original-project" data-research-step="2"><h3><strong>WP2</strong> Programming Interactive Systems</h3><img src="assets/research-scratch.png" alt="Scratch programming prototype"><p>Educator-Co-Designed AI Support for<br>Scratch Programming</p></div>
-      <div class="research-original-next" data-research-step="1">Extending SketchMind from Iterative to<br>Recursive Algorithms</div>
-      <div class="research-original-next" data-research-step="2">Playable Counterexamples for Programming<br>Interactive Programs</div>
-    </div>
-    <div class="research-original-wide research-original-learning" data-research-step="3"><h3><strong>WP3</strong> Pedagogical Value</h3><p>Large-scale Evaluation, Learning Outcome, Controlled Study<br>Effects of Counterexample-Based Feedback on Learning</p></div>
-    <div class="research-original-wide research-original-generation" data-research-step="4"><h3><strong>WP4</strong> Counterexample Generation</h3><p class="research-methods"><span>LLM-based</span><span>Fuzzing</span><span>SMT Solver</span><span>Hybrid Method</span></p><p>Technical Comparison of Generation Methods across Domains</p></div>
-    <div class="research-ppt-footer" role="img" aria-label="JDPLS · ETH Zurich · EPFL"></div>
-    <aside class="notes">
-      More broadly, my PhD research focuses on pedagogical counterexample generation for early programming education.
-
-      [1] As part of WP1, we are currently extending SketchMind to recursive algorithms, moving beyond linear traces to support recursive structures.
-
-      [2] In WP2, we move to interactive programs like Scratch, where we aim to make counterexamples playable.
-
-      [3] WP3 focuses on evaluating learning outcomes,
-      [4] and WP4 focuses on comparing different counterexample generation methods.
-
-      [5] Today, I'd like to share some of our ongoing work on recursion.
-    </aside>
-  </section>
-
-  <section class="slide recursion-current" data-title="Current work · SketchMind for recursion" data-min="0.7">
-    <div class="rec-kicker">Current work · SketchMind for recursion</div>
-    <h2>Three ways to express the same recursion</h2>
-    <p class="rec-subtitle">Learners draw the structure. SketchMind makes it executable.</p>
-    <div class="rec-examples"><div class="rec-example"><svg viewBox="0 0 480 360" role="img" aria-label="Nested circles expressing Fibonacci of three"><text x="22" y="42" class="ink">n = 3</text><ellipse cx="240" cy="205" rx="215" ry="140"/><text x="220" y="93" class="label">f(3) = 2</text><ellipse cx="155" cy="218" rx="95" ry="88"/><text x="125" y="155" class="label">f(2) = 1</text><ellipse cx="370" cy="218" rx="65" ry="88"/><text x="334" y="215" class="ink">f(1)</text><text x="350" y="257" class="base-text">1</text><ellipse class="base" cx="112" cy="235" rx="36" ry="29"/><ellipse class="base" cx="198" cy="235" rx="36" ry="29"/><text x="90" y="242" class="small-ink">1</text><text x="183" y="242" class="small-ink">0</text><text x="263" y="237" class="plus">+</text></svg><h3>Nested circles</h3><p>Calls nested inside their caller</p></div><div class="rec-example"><svg viewBox="0 0 480 360" role="img" aria-label="Brackets expressing the same recursive calls"><text x="22" y="42" class="ink">n = 3</text><text x="211" y="91" class="label">f(3) = 2</text><path d="M65 76 Q10 205 65 336 M415 76 Q470 205 415 336 M132 143 Q95 230 132 305 M218 143 Q255 230 218 305 M323 143 Q290 230 323 305 M384 143 Q421 230 384 305"/><text x="135" y="131" class="label">f(2) = 1</text><text x="134" y="243" class="small-ink">1 + 0</text><text x="263" y="243" class="plus">+</text><text x="322" y="212" class="ink">f(1)</text><text x="344" y="262" class="base-text">1</text></svg><h3>Brackets</h3><p>Each call enclosed by brackets</p></div><div class="rec-example"><svg viewBox="0 0 480 360" role="img" aria-label="Node-link tree expressing Fibonacci of three"><path class="edge" d="M240 86 L135 202 M240 86 L359 202 M135 202 L80 315 M135 202 L206 315"/><ellipse cx="240" cy="75" rx="49" ry="39"/><ellipse cx="135" cy="202" rx="49" ry="39"/><ellipse class="base" cx="359" cy="202" rx="49" ry="39"/><ellipse class="base" cx="80" cy="315" rx="34" ry="28"/><ellipse class="base" cx="206" cy="315" rx="34" ry="28"/><text x="218" y="24" class="label">f(3)</text><text x="113" y="150" class="label">f(2)</text><text x="337" y="150" class="label">f(1)</text><text x="223" y="87" class="plus">+</text><text x="118" y="214" class="plus">+</text><text x="350" y="214" class="small-ink">1</text><text x="72" y="324" class="small-ink">1</text><text x="198" y="324" class="small-ink">0</text></svg><h3>Node-link tree</h3><p>Calls connected in a tree</p></div></div>
-    <div class="rec-takeaway">Same recursive calls. Same base cases. <strong>f(3) = 2</strong></div>
-    <aside class="notes">We collected examples from textbooks and teaching materials and found different ways of representing the same recursive structure, such as nested circles, brackets, and node-link trees.
-
-We're now exploring how to support these different visual representations and make learners' own sketches executable.</aside>
-  </section>
-
-  <section class="slide recursion-live" data-title="Live demo · Recursion prototype" data-min="2">
-    <div class="rec-demo-heading"><div><div class="rec-kicker">Current prototype · Live demo</div><h2>Draw, expand, return</h2></div><a href="https://yang-emily.github.io/sketchmind-recursion-demo/" target="_blank" rel="noopener noreferrer">Open demo ↗</a></div>
-    <div class="rec-demo-with-feedback">
-      <div class="rec-demo-frame"><iframe data-src="https://yang-emily.github.io/sketchmind-recursion-demo/" title="SketchMind recursion prototype" allow="fullscreen"></iframe></div>
-      <div class="rec-demo-feedback"><h3>We’d love to hear<br>your thoughts!</h3><ul>
-        <li>What feels natural or unintuitive?</li>
-        <li>How would you use this in teaching?</li>
-        <li>What other forms of recursive reasoning should we support?</li>
-      </ul></div>
-    </div>
-    <p class="rec-demo-hint">Choose <strong>General recursion</strong> · Define the calls and base cases · Expand and bring values back</p>
-    <aside class="notes">Let me give you a quick live demo of our current prototype. I'd really love to hear your thoughts, especially from a teaching and learning perspective.</aside>
-  </section>
-
   <section class="slide center bkdiv" data-backup data-title="Backup" data-min="0">
     <div class="sec"><b>Backup</b></div>
     <h1>Backup</h1>
@@ -976,6 +925,5 @@ We're now exploring how to support these different visual representations and ma
 <script src="js/sm-overview.js?v=91"></script>
 <script src="js/sm-concept.js?v=91"></script>
 <script src="js/sm-nav.js?v=105"></script>
-<script src="js/sm-recursion.js?v=3"></script>
 </body>
 </html>
